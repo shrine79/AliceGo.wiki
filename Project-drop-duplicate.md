@@ -1,7 +1,7 @@
-The project aims at create a Python script to drop "duplicated record" from MS Excel spreadsheet. 
+### The project aims at create a Python script to drop "duplicated record" from MS Excel spreadsheet. 
 
-Inputs:
+1. Inputs:
     Currently supports xls only. Will add support for .csv and .xslx.
 
-Output: 
+2. Output: 
     Format matches input file. 
