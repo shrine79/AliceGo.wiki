@@ -5,3 +5,6 @@
 
 2. Output: 
     Format matches input file. 
+
+3. Usage:
+   drop _input file_ _output_file_
